@@ -19,6 +19,6 @@ return r
 
 The Uno-Choice Dynamic Choice Parameter has an additional option to allow users to specify multiple lines selects (i.e.: <select multiple="multiple">). Another difference with the original job parameter, is that this parameter is filterable. If the "Enable filters" option is checked, an extra input box will be displayed allowing users to filter the options.
 
-
+![](http://i.imgur.com/Y7RrvRr.png)
 
 
