@@ -1,5 +1,7 @@
 This job parameter is similar to the Uno Choice Cascade Dynamic Choice Parameter. But it doesn't exactly provide a job parameter. Instead, it provides a reference for choosing the right parameters. 
 
+An example of use of this parameter might help. Image you are a researcher that have a Jenkins job that is triggered several times a day, and your job produces three graphs. Depending on what was plotted on these graphs, your next execution may need different parameters. Going back to the job screen, or having to look at somewhere else for the graphs can be time consuming (and boring). Thus this plug-in, that can add HTML elements with artifacts from your previous builds.
+
 You will have to provide a Groovy Script that can be used to compose different elements. Namely:
 
 - An input text box (&lt;input value="" &gt;). The Groovy script must return a String.
