@@ -7,3 +7,5 @@ Below you will find links to each job parameter with a short introduction and so
 - [Uno-Choice Dynamic Choice Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Dynamic-Choice-Parameter)
 
 - [Uno-Choice Cascade Dynamic Choice Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Cascade-Dynamic-Choice-Parameter)
+
+- [Uno-Choice Dynamic Reference Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Dynamic-Reference-Parameter)
