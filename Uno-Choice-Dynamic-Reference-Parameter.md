@@ -2,9 +2,9 @@ This job parameter is similar to the Uno Choice Cascade Dynamic Choice Parameter
 
 You will have to provide a Groovy Script that can be used to compose different elements. Namely:
 
-- An input text box (<input value="" >). The Groovy script must return a String.
-- An ordered list (<ol></ol>). The Groovy script must return a List.
-- An unordered list (<ul></ul>). The Groovy script must return a List.
-- Custom formatted HTML (you name it). The Groovy script must return a String (you can include any HTML tags here, e.g.: some <table>, or a <form> to another web site)
+- An input text box (&lt;input value="" &gt;). The Groovy script must return a String.
+- An ordered list (&lt;ol&gt;&lt;/ol&gt;). The Groovy script must return a List.
+- An unordered list (&lt;ul&gt;&lt;/ul&gt;). The Groovy script must return a List.
+- Custom formatted HTML (you name it). The Groovy script must return a String (you can include any HTML tags here, e.g.: some &lt;table&gt;, or a &lt;form&gt; to another web site)
 - A simple image gallery (we will explain this one later)
 
