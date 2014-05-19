@@ -17,8 +17,23 @@ for (i in 1..10) {
 return r
 </pre>
 
+There are four supported HTML elements to be used to render these options with this job parameter: Single Select (produces a <select>), Multi Select (produces a <select multiple="multiple">), Radio Buttons (produces several <input type="radio">) and Check Boxes (<input type="checkbox">).
+
+![](http://i.imgur.com/EuEGcLo.png)
+
 The Uno-Choice Dynamic Choice Parameter has an additional option to allow users to specify multiple lines selects (i.e.: <select multiple="multiple">). Another difference with the original job parameter, is that this parameter is filterable. If the "Enable filters" option is checked, an extra input box will be displayed allowing users to filter the options.
 
 ![](http://i.imgur.com/Y7RrvRr.png)
 
+### Uno-Choice Cascade Dynamic Choice Parameter
+
+This parameter has the same features as the Uno-Choice Dynamic Choice Parameter, but with the *cascading* feature. This feature enables this plug-in to be re-rendered once one of its **referenced parameters** are changed (clicked, selected).
+
+![](http://i.imgur.com/naJUmxM.png)
+
+![](http://i.imgur.com/0r9496H.png)
+
+You have to provide a comma separeted list of referenced parameters. These parameters must be present in the UI. Your Uno-Choice Cascade Dynamic Choice Parameter will look for each referenced parameter and will register an event listener. Once the referenced parameter changes, its name and value will be passed to the Groovy script as variables, and the script will be re-rendered. Finally, the options will be updated.
+
+![](http://i.imgur.com/hSu913w.png)
 
