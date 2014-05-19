@@ -4,26 +4,7 @@ The Uno-Choice Plug-in provides job parameter types that are missing in other pl
 
 Below you will find each job parameter, a short introduction and some screen shots and code snippets to help you. Please keep in mind that our idea is to either a) make this plug-in available in Jenkins update center or b) contribute to existing plug-ins. In the meantime follow [the instructions for using the BioUno update center](http://biouno.org/jenkins-update-site.html).
 
-### Uno-Choice Dynamic Choice Parameter
-
-This parameter is based on the Dynamic Choice Parameter, a job parameter from the Jenkins Dynamic Parameter Plug-in. The parameter is created based on the output of a Groovy script. This script is supposed to return a list, as in the example below:
-
-<pre>
-def fac(n) { n == 0 ? 1 : n * fac(n - 1) }
-r = []
-for (i in 1..10) {
-  r.push(fac(i))
-}
-return r
-</pre>
-
-There are four supported HTML elements to be used to render these options with this job parameter: Single Select (produces a <select>), Multi Select (produces a <select multiple="multiple">), Radio Buttons (produces several <input type="radio">) and Check Boxes (<input type="checkbox">).
-
-![](http://i.imgur.com/EuEGcLo.png)
-
-The Uno-Choice Dynamic Choice Parameter has an additional option to allow users to specify multiple lines selects (i.e.: <select multiple="multiple">). Another difference with the original job parameter, is that this parameter is filterable. If the "Enable filters" option is checked, an extra input box will be displayed allowing users to filter the options.
-
-![](http://i.imgur.com/Y7RrvRr.png)
+- [Uno-Choice Dynamic Choice Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Dynamic-Choice-Parameter)
 
 ### Uno-Choice Cascade Dynamic Choice Parameter
 
