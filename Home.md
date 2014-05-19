@@ -2,7 +2,7 @@ The Uno-Choice Plug-in provides job parameter types that are missing in other pl
 
 ## Job Parameter Types
 
-Below you will find each job parameter, a short introduction and some screen shots and code snippets to help you. Please keep in mind that our idea is to either a) make this plug-in available in Jenkins update center or b) contribute to existing plug-ins. In the meantime follow [the instructions for using the BioUno update center](http://biouno.org/jenkins-update-site.html).
+Below you will find links to each job parameter with a short introduction and some screen shots and code snippets to help you. Please keep in mind that our idea is to either a) make this plug-in available in Jenkins update center or b) contribute to existing plug-ins. In the meantime follow [the instructions for using the BioUno update center](http://biouno.org/jenkins-update-site.html).
 
 - [Uno-Choice Dynamic Choice Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Dynamic-Choice-Parameter)
 
