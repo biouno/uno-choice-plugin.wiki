@@ -70,3 +70,9 @@ To do this simply check the hidden option in the Uno-Choice configuration
 ![](https://github.com/imoutsatsos/wiki_image_resources/blob/master/UC18_1F.png)
 
 I hope this can help you get started using the unique features that Uno-Choice Reference Parameters now make possible.
+
+## Seeing it in action
+
+In the GIF file below you can see that the second parameter is not displayed, since it has been marked as hidden. However, once the job is triggered the hidden parameter value is passed to the build as any other normal parameter.
+
+![](http://i.imgur.com/zNACH1T.gif)
