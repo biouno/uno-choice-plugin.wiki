@@ -61,7 +61,7 @@ This is also new in Uno-Choice!
 
 Using the exact procedure shown above, we can **generate a hidden parameter** that can be passed to the build. The only difference is that this parameter will not be shown in the Jenkins job form UI.
 
-Why would you want to this? 
+Why would you want to do this? 
 
 Imagine that this is a dynamic parameter that your build needs. You want to generate it from the referenced parameters of the UI but you don't want to display it to the user.
 
