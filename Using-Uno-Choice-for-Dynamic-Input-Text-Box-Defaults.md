@@ -63,7 +63,7 @@ Using the exact procedure shown above, we can **generate a hidden parameter** th
 
 Why would you want to this? 
 
-Imagine that this is a dynamic parameter that your build needs. You want to generate it from the referenced parameters of the UI but you don't' want to display it to the user.
+Imagine that this is a dynamic parameter that your build needs. You want to generate it from the referenced parameters of the UI but you don't want to display it to the user.
 
 To do this simply check the hidden option in the Uno-Choice configuration
 
