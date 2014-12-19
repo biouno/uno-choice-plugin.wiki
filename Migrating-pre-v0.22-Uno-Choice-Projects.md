@@ -11,6 +11,8 @@ So, the only option is to start creating new 'parallel' Jenkins projects and cop
 
 So two instances of Jenkins, two versions of the Uno-Choice plugin and a few strong cups of coffee to take you through the inspect and copy-paste process! Unless there is a better way?
 
+**DISCLAIMER**: If you have **just a few scattered uses of old Uno-Choice controls**, the process below may be an overkill! Just delete the old Uno-Choice control from your project configuration and replace it with the new Uno-Choice parameter. Redo the configuration similarly to your old parameter.
+
 ###Refactoring Uno-Choice xml
 How about if we decide to directly refactor the project config.xml files without involving Jenkins?
 
@@ -37,11 +39,11 @@ But what makes XMLNotepad even more useful for this refactoring job is its abili
 
 Here is what such a project may look like when viewed in XMLNotepad
 
-[[image/dummyParamProject.jpg]]
+[[images/dummyParamProject.jpg]]
 
 I name these dummy Uno-Choice parameters in a way that helps me identify their overall type and function. This is helpful when I view the expanded nodes in XMLNotepad.
 
-[[image/ucScriptVsLet.jpg]]
+[[images/ucScriptVsLet.jpg]]
 
 ###Main migration process
 You will migrate each of the old Uno-Choice parameters in your projects **one by one to the corresponding new Uno-Choice type**. Note that the early Uno-Choice plugin had a lot more parameter types. These are now condensed to just three Uno-Choice parameter types:
@@ -52,4 +54,13 @@ You will migrate each of the old Uno-Choice parameters in your projects **one by
 1. Using XMLNotepad open the config.xml file for the project you want to migrate, and the config.xml file of the 'dummy' Jenkins project. 
 2. For each old Uno-Choice parameter in the config.xml add the corresponding Uno-Choice node from the 'dummy' file (by copy/paste or drug and drop). If the node ends-up at the wrong level in the hierarchy, you can move it using the 4 'arrow nudge buttons' in the XMLNotepad icon bar.
 3. Expand each old and new node so you can see their full structure.
-4. Edit the new node to match the old one where possible (such as name, description, referenced parameters etc). You do not necessarily have to type these edits, as you can copy/paste (CTRL-Click-drug and drop) these nodes from the old parameter to the new one. These works great from simple strings to entire scripts!
+[[images/oldVsNewUCScriptler.jpg]]
+4. Edit the new node to **match the old one where possible** (such as name, description, referenced parameters etc). You **do not necessarily have to type these edits**, as you can copy/paste (CTRL-Click-drug and drop)these nodes from the old parameter to the new one. These works great from simple strings to entire scripts!
+5. Use the full functionality of XMLNotepad to make your editing session easier. Nodes, elements, attributes etc. can be added, duplicated, moved and deleted with ease. Experiment and you'll know what I mean.
+6. Once your new Uno-Choice node is configured to resemble the old one **you can delete the old node**
+7. Once you **replace all the of the old Uno-Choice nodes with new ones** you can save the config.xml file and make it visible to the Jenkins server again!
+8. Now you can do a reload to load the updated project configuration.
+
+At this stage your project should reload fine into Jenkins. You will of course want to do some tests to insure that you have retained all of the dynamic expected behavior of your user interface controls using the new Uno-Choice parameters. 
+
+Of course, you can still do some fine tuning or corrections using the Jenkins project configuration tool, but the process above should have saved you a lot of time (I hope at least... it certainly did for me).
