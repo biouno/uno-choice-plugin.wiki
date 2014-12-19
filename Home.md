@@ -9,3 +9,5 @@ Below you will find links to each job parameter with a short introduction and so
 - [Uno-Choice Cascade Dynamic Choice Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Cascade-Dynamic-Choice-Parameter)
 
 - [Uno-Choice Dynamic Reference Parameter](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Dynamic-Reference-Parameter)
+
+As we approached the release of Uno-Choice v1.0 in December 2014, we have also prepared an updated wiki page on the Jenkins wiki. Review this [wiki page](https://wiki.jenkins-ci.org/display/JENKINS/Uno+Choice+Plugin) for the most updated documentation.
