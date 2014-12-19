@@ -28,4 +28,28 @@ And expanding one of the nodes you can easily navigate, review and edit each ele
 
 But what makes XMLNotepad even more useful for this refactoring job is its ability to copy, paste, move and delete nodes, elements and attributes at any level of granularity you desire. Furthermore **you can work simultaneously with more than one open files** and perform operations between files with 'drug and drop' ease.
 
-To be continued....
+###Migration process Pre-requisites
+1. Download and install Uno-Choice v0.22 from the [Uno-Choice hpi file](https://groups.google.com/group/biouno-developers/attach/e28e6142a2cc3823/uno-choice.hpi?part=0.1&authuser=0) (found on the developers list). The plugin needs a server restart to install. So.. 
+2. Shut down your Jenkins server!
+3. Insure that you have backups of the jobs you want to migrate. I simply 'hid'my current jobs by renaming the Jenkins jobs folder, but this may not be appropriate for you case. The point is you **don't want to have your old jobs imported automatically** when Jenkins restarts, so do what it takes to do so. Typically you'll need to remove or rename the config.xml files from jobs you want to prevent from auto-importing.
+4. Restart the server. The Uno-Choice v0.22 will now install
+5. Create a **new parameterized 'dummy' job** and **add all of the new Uno-Choice parameters**. You may want to add copies of each Uno-Choice parameter with different options such as Groovy Script or Scriptler. The idea here is to have some 'seeded' Uno-Choice parameter nodes that you can use as targets during the migration of your old Uno-Choice parameters using XMLNotepad. 
+
+Here is what such a project may look like when viewed in XMLNotepad
+
+[[image/dummyParamProject.jpg]]
+
+I name these dummy Uno-Choice parameters in a way that helps me identify their overall type and function. This is helpful when I view the expanded nodes in XMLNotepad.
+
+[[image/ucScriptVsLet.jpg]]
+
+###Main migration process
+You will migrate each of the old Uno-Choice parameters in your projects **one by one to the corresponding new Uno-Choice type**. Note that the early Uno-Choice plugin had a lot more parameter types. These are now condensed to just three Uno-Choice parameter types:
+* Dynamic Choice (org.biouno.unochoice.ChoiceParameter)
+* Cascade Dynamic Choice (org.biouno.unochoice.CascadeChoiceParameter)
+* Dynamic Reference (org.biouno.unochoice.DynamicReferenceParameter)
+
+1. Using XMLNotepad open the config.xml file for the project you want to migrate, and the config.xml file of the 'dummy' Jenkins project. 
+2. For each old Uno-Choice parameter in the config.xml add the corresponding Uno-Choice node from the 'dummy' file (by copy/paste or drug and drop). If the node ends-up at the wrong level in the hierarchy, you can move it using the 4 'arrow nudge buttons' in the XMLNotepad icon bar.
+3. Expand each old and new node so you can see their full structure.
+4. Edit the new node to match the old one where possible (such as name, description, referenced parameters etc). You do not necessarily have to type these edits, as you can copy/paste (CTRL-Click-drug and drop) these nodes from the old parameter to the new one. These works great from simple strings to entire scripts!
