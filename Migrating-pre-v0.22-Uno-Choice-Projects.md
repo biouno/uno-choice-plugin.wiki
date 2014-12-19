@@ -55,7 +55,7 @@ You will migrate each of the old Uno-Choice parameters in your projects **one by
 2. For each old Uno-Choice parameter in the config.xml add the corresponding Uno-Choice node from the 'dummy' file (by copy/paste or drug and drop). If the node ends-up at the wrong level in the hierarchy, you can move it using the 4 'arrow nudge buttons' in the XMLNotepad icon bar.
 3. Expand each old and new node so you can see their full structure.
 [[images/oldVsNewUCScriptler.jpg]]
-4. Edit the new node to **match the old one where possible** (such as name, description, referenced parameters etc). You **do not necessarily have to type these edits**, as you can copy/paste (CTRL-Click-drug and drop)these nodes from the old parameter to the new one. These works great from simple strings to entire scripts!
+4. Edit the new node to **match the old one where possible** (such as name, description, referenced parameters etc). You **do not necessarily have to type these edits**, as you can copy/paste (CTRL-Click-drug and drop)these nodes from the old parameter to the new one. This technique works great from simple strings to entire scripts!
 5. Use the full functionality of XMLNotepad to make your editing session easier. Nodes, elements, attributes etc. can be added, duplicated, moved and deleted with ease. Experiment and you'll know what I mean.
 6. Once your new Uno-Choice node is configured to resemble the old one **you can delete the old node**
 7. Once you **replace all the of the old Uno-Choice nodes with new ones** you can save the config.xml file and make it visible to the Jenkins server again!
