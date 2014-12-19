@@ -12,6 +12,20 @@ So, the only option is to start creating new 'parallel' Jenkins projects and cop
 So two instances of Jenkins, two versions of the Uno-Choice plugin and a few strong cups of coffee to take you through the inspect and copy-paste process! Unless there is a better way?
 
 ###Refactoring Uno-Choice xml
-How about if we decide to directly refactor the project config.xml files without involving Jenkins. Well, I would not want to do this working with xml directly in text form, but with a tool like [https://xmlnotepad.codeplex.com/] perhaps it can be easier
+How about if we decide to directly refactor the project config.xml files without involving Jenkins?
 
-To be continued...
+Well, I would not recommend doing this working with xml directly, but I would be willing to attempt it with a tool like [XMLNotepad](https://xmlnotepad.codeplex.com/).
+
+The advantage of [XMLNotepad](https://xmlnotepad.codeplex.com/) is that it displays a coherent xml tree and allows you to edit the xml as nodes, elements and attributes easily moving and copying them from one file to another. This is a big advantage when you try to work with complicated xml files such as the config.xml from Jenkins that could potentially contain bits of code etc.
+
+The structure of a rather complicated config.xml file looks a lot less intimidating in XMLNotepad!
+
+[[images/configInXmlNotepad.jpg]]
+
+And expanding one of the nodes you can easily navigate, review and edit each element and attribute value shown in the right panel.
+
+[[images/xpandedCascadeNode.jpg]]
+
+But what makes XMLNotepad even more useful for this refactoring job is its ability to copy, paste, move and delete nodes, elements and attributes at any level of granularity you desire. Furthermore **you can work simultaneously with more than one open files** and perform operations between files with 'drug and drop' ease.
+
+To be continued....
