@@ -39,8 +39,6 @@ So I write my groovy script to return the following formatted HTML:
 
 Note that `dynRefParam` is the value that my groovy script dynamically generates and refreshes based on the referenced parameters (DATA_RUN,PROPERTIES in this case).
 
-Also, note that the name of the input field must be ``value`` in order to be correctly detected.
-
 ## A Dynamic Text Box Based on Uno-Choice
 
 So here is how the PROP_VALUE parameter is rendered in the Jenkins UI.
